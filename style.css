@@ -1,136 +1,148 @@
-    *{
+    * {
         box-sizing: border-box;
         margin: 0;
         padding: 0;
     }
-    body{
+
+    body {
         font-family: Arial, Helvetica, sans-serif;
         background-color: #000;
         color: #fff;
         line-height: 1.6;
     }
-    .container{
+
+    .container {
         width: 100%;
         max-width: 1100px;
         margin: 0 auto;
     }
+
     .skip-link {
-    position: absolute;
-    top: -40px;
-    background-color: #000;
-    color: #fff;
+        position: absolute;
+        top: -40px;
+        background-color: #000;
+        color: #fff;
     }
+
     .skip-link:focus {
-    top: 0;
+        top: 0;
     }
+
     .header {
-    background-color: #cc00cc;
-    padding: 40px 0 25px 0;
-    text-align: center;
+        background-color: #cc00cc;
+        padding: 40px 0 25px 0;
+        text-align: center;
     }
+
     .main-title {
-  font-size: 36px;
-  margin-bottom: 8px;
-}
+        font-size: 36px;
+        margin-bottom: 8px;
+    }
 
-.subtitle {
-  font-size: 18px;
-  margin-bottom: 20px;
-}
+    .subtitle {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
 
-nav ul {
-  list-style: none;
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-}
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
 
-nav a {
-  color: #fff;
-  text-decoration: none;
-  font-weight: bold;
-}
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+    }
 
-nav a:hover {
-  text-decoration: underline;
-}
+    nav a:hover {
+        text-decoration: underline;
+    }
 
-section {
-  padding: 40px 15px;
-  text-align: center;
-}
+    section {
+        padding: 40px 15px;
+        text-align: center;
+    }
 
-section h2 {
-  font-size: 28px;
-  margin-bottom: 15px;
-}
+    section h2 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
 
-#about p {
-  max-width: 750px;
-  margin: 0 auto;
-}
+    #about p {
+        max-width: 750px;
+        margin: 0 auto;
+    }
 
-.gallery-list {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 20px;
-}
+    .gallery-list {
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
 
-.gallery-list img {
-  width: 300px;
-  height: 220px;
-  object-fit: cover;
-  border: 3px solid #fff;
-  display: block;
-}
+    .gallery-list img {
+        width: 350px;
+        height: 400px;
+        object-fit: cover;
+        border: 3px solid #fff;
+        display: block;
+        transition: transform 0.25s ease;
+    }
 
-.contact-card {
-  max-width: 450px;
-  margin: 0 auto;
-  background-color: #1c1c1c;
-  padding: 25px;
-  text-align: left;
-}
+    .contact-card {
+        max-width: 450px;
+        margin: 0 auto;
+        background-color: #1c1c1c;
+        padding: 25px;
+        text-align: left;
+    }
 
-.contact-card label {
-  display: block;
-  margin-bottom: 5px;
-}
+    .contact-card label {
+        display: block;
+        margin-bottom: 5px;
+    }
 
-.contact-card input,
-.contact-card textarea {
-  width: 100%;
-  padding: 8px;
-  margin-bottom: 15px;
-  background-color: #333;
-  color: #fff;
-  border: 1px solid #666;
-}
+    .contact-card input,
+    .contact-card textarea {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 15px;
+        background-color: #333;
+        color: #fff;
+        border: 1px solid #666;
+    }
 
-.btn {
-  background-color: #cc00cc;
-  color: #fff;
-  border: none;
-  padding: 10px 20px;
-  font-size: 16px;
-  cursor: pointer;
-}
+    .btn {
+        background-color: #cc00cc;
+        color: #fff;
+        border: none;
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+    }
 
-.btn:hover {
-  background-color: #a300a3;
-}
+    .btn:hover {
+        background-color: #a300a3;
+    }
 
-.footer {
-  background-color: #cc00cc;
-  padding: 20px 15px;
-  text-align: center;
-}
+    .footer {
+        background-color: #cc00cc;
+        padding: 20px 15px;
+        text-align: center;
+    }
 
-a:focus,
-button:focus,
-input:focus,
-textarea:focus {
-  outline: 3px solid #ffff00;
-}
+    a:focus,
+    button:focus,
+    input:focus,
+    textarea:focus {
+        outline: 3px solid #ffff00;
+    }
+
+    .gallery-list img:hover,
+    .gallery-list img:focus {
+        transform: scale(1.1);
+    }
